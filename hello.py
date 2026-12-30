@@ -1,0 +1,1 @@
+print('zin likes pork')
